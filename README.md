@@ -1,6 +1,6 @@
 # FastLocal — RAT landing page
 
-**Live:** https://premnm01.github.io/fastlocal/
+**Live:** https://fastlocal.prem-ium.online/ (GitHub Pages `premnm01/fastlocal` + Cloudflare CNAME proxied; old `premnm01.github.io/fastlocal/` 301s here)
 **Idea:** `~/tools/idea-validation-agents/memory/ideas/fasting-tracker-paid-once/` (score 61, verdict TEST)
 **Built:** 2026-12-23 · static single page, $0 hosting (GitHub Pages)
 
@@ -24,9 +24,10 @@ Click the link, then test the form once on the live page.
 
 ## Edit / redeploy
 
-- Source: `index.html` (inline CSS + JS) + `assets/fonts/*.woff2`.
+- Source: `index.html` (inline CSS + JS) + `assets/fonts/*.woff2` + `CNAME` (`fastlocal.prem-ium.online`).
 - `git add -A && git commit && env -u GITHUB_TOKEN git push origin main` (gh account `premnm01`; the env token belongs to another account).
 - Pages rebuilds in ~30–60s.
+- DNS: Cloudflare zone `prem-ium.online`, CNAME `fastlocal` → `premnm01.github.io` (proxied, TTL auto). Cloudflare edge serves TLS; plain HTTP 301s to HTTPS.
 
 ## Notes
 
